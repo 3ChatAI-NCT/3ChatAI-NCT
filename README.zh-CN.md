@@ -63,7 +63,7 @@
 
 | 仓库 | 方向 | 核心价值 |
 | :--- | :--- | :--- |
-| [**rho-bench**](https://github.com/3ChatAI-NCT/rho-bench) | 主动对话目标评测基准 | 覆盖 3 大垂直域 500 任务，评测角色型 Agent 在对话中主动形成并推进目标的能力（[arXiv:2612.03181](https://arxiv.org/abs/2612.03181) · [HF 数据集](https://huggingface.co/datasets/3chat/rho-bench)） |
+| [**rho-bench**](https://github.com/3ChatAI-NCT/rho-bench) | 主动对话目标评测基准 | 覆盖 3 大垂直域 150 任务族共 750 个任务，评测角色型 Agent 在对话中主动形成并推进目标的能力（[arXiv:2612.03181](https://arxiv.org/abs/2612.03181) · [HF 数据集](https://huggingface.co/datasets/3chat/rho-bench)） |
 | [**3chatai-agent-eval**](https://github.com/3ChatAI-NCT/3chatai-agent-eval) | 多轮 Agent 评测与回归 | 面向生产级对话 Agent 的多轮自动化评分、质量回归与效果验证工具 |
 | [**3chatai-deepseek-harness-plugin**](https://github.com/3ChatAI-NCT/3chatai-deepseek-harness-plugin) | 私域客户运营插件（DSH） | 连接企微/微信/小红书/抖音及 WhatsApp/Instagram/Facebook，实现客户筛选、人工确认后个性化触达与 Agent 自动接棒 |
 
