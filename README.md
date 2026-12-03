@@ -64,7 +64,7 @@
 
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
-| [**rho-bench**](https://github.com/3ChatAI-NCT/rho-bench) | Proactive Dialogue Benchmark | Evaluating goal-directed initiative in role-delegated agents across 3 domains & 500 tasks ([arXiv:2612.03181](https://arxiv.org/abs/2612.03181) · [HF Dataset](https://huggingface.co/datasets/3chat/rho-bench)) |
+| [**rho-bench**](https://github.com/3ChatAI-NCT/rho-bench) | Proactive Dialogue Benchmark | Evaluating goal-directed initiative in role-delegated agents across 3 domains, 150 families & 750 tasks ([arXiv:2612.03181](https://arxiv.org/abs/2612.03181) · [HF Dataset](https://huggingface.co/datasets/3chat/rho-bench)) |
 | [**3chatai-agent-eval**](https://github.com/3ChatAI-NCT/3chatai-agent-eval) | Agent Evaluation & Regression | Multi-turn conversation evaluation, rubric scoring & automated regression checks for production agents |
 | [**3chatai-deepseek-harness-plugin**](https://github.com/3ChatAI-NCT/3chatai-deepseek-harness-plugin) | Customer Growth Plugin (DSH) | Query customers and execute human-confirmed personalized outreach across WhatsApp, Instagram, Facebook & WeCom |
 
